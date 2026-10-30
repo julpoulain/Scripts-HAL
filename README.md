@@ -55,7 +55,7 @@ Pour une structure donnée (identifiée par son `structId` HAL), le script :
 - **0** — revue mono-disciplinaire pure (tous les articles dans un seul domaine)
 - **1** — revue parfaitement interdisciplinaire (distribution uniforme entre tous les domaines)
 
-Une revue est considérée comme interdisciplinaire si son score dépasse le seuil `INTER_THRESHOLD` (0.4 par défaut). Ce seuil ne correspond à rien de précis et peut-être modifié. Le score permet surtout d'obtenir un aperçu à gros trait du caractère interdisciplinaire ou non de certaines revues.
+Une revue est considérée comme interdisciplinaire si son score dépasse le seuil `INTER_THRESHOLD` (0.4 par défaut). Ce seuil ne correspond à rien de précis et peut-être modifié. Le score permet surtout d'obtenir un aperçu à gros trait du caractère plus ou moins interdisciplinaire de certaines revues.
 
 ### Paramètres configurables
 
